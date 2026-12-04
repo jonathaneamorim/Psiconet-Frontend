@@ -19,7 +19,11 @@ A documentação está dividida nas seguintes categorias:
 ### 3. Guias de Desenvolvimento
 - [Padrões de Requisição à API](./api/padroes-requisicao.md): Como utilizar o `apiClient` e os Server Actions.
 - [Guia de Componentes (Atomic Design)](./componentes/guia-componentes.md): Como criar, organizar e usar componentes de UI.
-- [Convenções de Código](./convencoes/convencoes-codigo.md): Boas práticas, nomeclaturas e padrões TypeScript.
+- [Convenções de Código](./convencoes/convencoes-codigo.md): Boas práticas, nomenclaturas e padrões TypeScript.
+
+### 4. Materiais de Apoio e Apresentação
+- [Manual do Usuário (v2.0)](https://docs.google.com/document/d/1FBdoZQzZyWEuxcU29etLnS5OqKi8CZCa/edit?usp=sharing&ouid=104804984615991190049&rtpof=true&sd=true): Guia completo com capturas de tela e instruções detalhadas para pacientes, psicólogos e administradores.
+- [Vídeo de Demonstração do Sistema](https://drive.google.com/file/d/1jB_RWL-MlORuz_16IX_Zafk-uyDVhppL/view?usp=drivesdk): Apresentação guiada de ponta a ponta com os principais fluxos da plataforma.
 
 ## 🚀 Como Contribuir
 
